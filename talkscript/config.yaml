@@ -1,0 +1,10 @@
+name: TalkScript
+version: "0.1.0"
+description: A simple AI-powered voice-to-script execution tool.
+
+# Example command mappings
+commands:
+  "run backup": "python /path/to/backup.py"
+  "shutdown server": "sudo shutdown now"
+  "list files": "ls -l"
+  "hello world": "echo 'Hello, World!'"
